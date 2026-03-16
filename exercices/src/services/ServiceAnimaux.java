@@ -21,15 +21,12 @@ public class ServiceAnimaux {
      * Demande à l'utilisateur de saisir le nom d'un animal et l'ajoute à la liste d'animaux.
      * Affiche un message de confirmation une fois que l'animal est ajouté.
      */
-    public void ajouterAnimal() {
-        //Le code de cette méthode sera ajouté par le programmeur Alpha, dans une branche spécifique
-        /*   
+    public void ajouterAnimal() {  
         Scanner scanner = new Scanner(System.in);
         System.out.print("Entrez le nom de l'animal à ajouter : ");
         String nomAnimal = scanner.nextLine();
         animaux.add(nomAnimal);
         System.out.println(nomAnimal + " a été ajouté à la liste.");
-        */
     }
 
 
